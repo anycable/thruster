@@ -1,6 +1,8 @@
 # AnyCable changes
 
-## master
+## 0.1.19
+
+* Upgraded to AnyCable v1.6.6
 
 - Add AnyCable graceful shutdown.
 
