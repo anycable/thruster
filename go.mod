@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	github.com/anycable/anycable-go v1.6.9
+	github.com/anycable/anycable-go v1.6.10
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/mod v0.43.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
@@ -23,4 +23,4 @@ require (
 
 tool golang.org/x/vuln/cmd/govulncheck
 
-replace github.com/anycable/anycable-go => github.com/anycable/anycable v1.6.9
+replace github.com/anycable/anycable-go => github.com/anycable/anycable v1.6.10
