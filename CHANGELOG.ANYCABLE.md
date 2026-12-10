@@ -1,5 +1,9 @@
 # AnyCable changes
 
+## 0.1.30
+
+* Upgraded to AnyCable v1.6.23
+
 ## 0.1.29
 
 * Upgraded to AnyCable v1.6.22 and Thruster 0.1.28

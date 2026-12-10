@@ -3,7 +3,7 @@ module github.com/basecamp/thruster
 go 1.27.4
 
 require (
-	github.com/anycable/anycable-go v1.6.22
+	github.com/anycable/anycable-go v1.6.23
 	github.com/klauspost/compress v1.20.4
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.59.0
@@ -63,4 +63,4 @@ require (
 
 tool golang.org/x/vuln/cmd/govulncheck
 
-replace github.com/anycable/anycable-go => github.com/anycable/anycable v1.6.22
+replace github.com/anycable/anycable-go => github.com/anycable/anycable v1.6.23
