@@ -10,6 +10,8 @@ permissions: {}
 
 jobs:
   release:
+    # thruster-pro mirrors main and tags from this repo; publish gems only from here
+    if: github.repository == 'anycable/thruster'
     runs-on: ubuntu-latest
     permissions:
       contents: read
