@@ -1,5 +1,9 @@
 # AnyCable changes
 
+## 0.1.31
+
+* Upgraded to AnyCable v1.6.24
+
 ## 0.1.30
 
 * Upgraded to AnyCable v1.6.23
